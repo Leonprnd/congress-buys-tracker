@@ -2,11 +2,11 @@
  "schema": 1,
  "source": "Eigen berekening",
  "disclaimer": "Eigen benadering op basis van officiële meldingen. GEEN officiële Quiver-ranglijst.",
- "generatedAt": "2026-12-18T13:10:33.500Z",
- "asOf": "2026-12-18",
- "latestPublished": "2026-12-16",
+ "generatedAt": "2026-12-19T12:38:52.843Z",
+ "asOf": "2026-12-19",
+ "latestPublished": "2026-12-17",
  "latestTrade": "2026-12-09",
- "sourceCheckedAt": "2026-12-18T13:10:33.436Z",
+ "sourceCheckedAt": "2026-12-19T12:38:52.769Z",
  "coverage": {
   "huis": true,
   "senaat": false
@@ -25,10 +25,10 @@
   "status": "indicatief gekalibreerd op 1 ongedateerde Quiver-momentopname (top 4 binnen 0,1 pt); niet bevestigd"
  },
  "stats": {
-  "tickers": 114,
-  "transactions": 158,
+  "tickers": 117,
+  "transactions": 161,
   "duplicatesRemoved": 17,
-  "totalAmount": 515158
+  "totalAmount": 518161
  },
  "stability": {
   "variants": 15,
@@ -38,16 +38,16 @@
   {
    "ticker": "PANW",
    "company": "Palo Alto Networks, Inc.",
-   "weight": 0.1261787645731989,
-   "baseWeight": 0.1261787645731989,
+   "weight": 0.12544749604852545,
+   "baseWeight": 0.12544749604852545,
    "amount": 65002,
    "transactions": 2
   },
   {
    "ticker": "MSFT",
    "company": "Microsoft Corporation",
-   "weight": 0.10483191564529717,
-   "baseWeight": 0.10483191564529717,
+   "weight": 0.10422436269808033,
+   "baseWeight": 0.10422436269808033,
    "amount": 54005,
    "transactions": 5
   }
@@ -56,120 +56,120 @@
   {
    "ticker": "PANW",
    "company": "Palo Alto Networks, Inc.",
-   "weight": 0.1261787645731989,
-   "baseWeight": 0.1261787645731989,
+   "weight": 0.12544749604852545,
+   "baseWeight": 0.12544749604852545,
    "amount": 65002,
    "transactions": 2
   },
   {
    "ticker": "MSFT",
    "company": "Microsoft Corporation",
-   "weight": 0.10483191564529717,
-   "baseWeight": 0.10483191564529717,
+   "weight": 0.10422436269808033,
+   "baseWeight": 0.10422436269808033,
    "amount": 54005,
    "transactions": 5
   },
   {
    "ticker": "DDOG",
    "company": "Datadog, Inc.",
-   "weight": 0.09900263608446341,
-   "baseWeight": 0.09900263608446341,
+   "weight": 0.09842886670359213,
+   "baseWeight": 0.09842886670359213,
    "amount": 51002,
    "transactions": 2
   },
   {
    "ticker": "EL",
    "company": "Estee Lauder Companies, Inc.",
-   "weight": 0.09900263608446341,
-   "baseWeight": 0.09900263608446341,
+   "weight": 0.09842886670359213,
+   "baseWeight": 0.09842886670359213,
    "amount": 51002,
    "transactions": 2
   },
   {
    "ticker": "MBGL",
    "company": "Mobility Global Inc.",
-   "weight": 0.09705954289751882,
-   "baseWeight": 0.09705954289751882,
+   "weight": 0.09649703470542939,
+   "baseWeight": 0.09649703470542939,
    "amount": 50001,
    "transactions": 1
   },
   {
    "ticker": "ARGX",
    "company": "argenx SE",
-   "weight": 0.03300540804956926,
-   "baseWeight": 0.03300540804956926,
+   "weight": 0.03281412533942153,
+   "baseWeight": 0.03281412533942153,
    "amount": 17003,
    "transactions": 3
   },
   {
    "ticker": "BHE",
    "company": "Benchmark Electronics, Inc.",
-   "weight": 0.03106231486262467,
-   "baseWeight": 0.03106231486262467,
+   "weight": 0.030882293341258797,
+   "baseWeight": 0.030882293341258797,
    "amount": 16002,
    "transactions": 2
   },
   {
    "ticker": "ON",
    "company": "ON Semiconductor Corporation",
-   "weight": 0.03106231486262467,
-   "baseWeight": 0.03106231486262467,
+   "weight": 0.030882293341258797,
+   "baseWeight": 0.030882293341258797,
    "amount": 16002,
    "transactions": 2
   },
   {
    "ticker": "COO",
    "company": "The Cooper Companies, Inc.",
-   "weight": 0.03106231486262467,
-   "baseWeight": 0.03106231486262467,
+   "weight": 0.030882293341258797,
+   "baseWeight": 0.030882293341258797,
    "amount": 16002,
    "transactions": 2
   },
   {
    "ticker": "PEP",
    "company": "Pepsico, Inc.",
-   "weight": 0.03106231486262467,
-   "baseWeight": 0.03106231486262467,
+   "weight": 0.030882293341258797,
+   "baseWeight": 0.030882293341258797,
    "amount": 16002,
    "transactions": 2
   },
   {
    "ticker": "GH",
    "company": "Guardant Health, Inc.",
-   "weight": 0.029119221675680082,
-   "baseWeight": 0.029119221675680082,
+   "weight": 0.028950461343096066,
+   "baseWeight": 0.028950461343096066,
    "amount": 15001,
    "transactions": 1
   },
   {
    "ticker": "SPGI",
    "company": "S&P Global Inc.",
-   "weight": 0.029119221675680082,
-   "baseWeight": 0.029119221675680082,
+   "weight": 0.028950461343096066,
+   "baseWeight": 0.028950461343096066,
    "amount": 15001,
    "transactions": 1
   },
   {
    "ticker": "META",
    "company": "Meta Platforms, Inc.",
-   "weight": 0.007772372747778352,
-   "baseWeight": 0.007772372747778352,
+   "weight": 0.007727327992650933,
+   "baseWeight": 0.007727327992650933,
    "amount": 4004,
    "transactions": 4
   },
   {
    "ticker": "NVDA",
    "company": "NVIDIA Corporation",
-   "weight": 0.007772372747778352,
-   "baseWeight": 0.007772372747778352,
+   "weight": 0.007727327992650933,
+   "baseWeight": 0.007727327992650933,
    "amount": 4004,
    "transactions": 4
   },
   {
    "ticker": "MU",
    "company": "Micron Technology, Inc.",
-   "weight": 0.007772372747778352,
-   "baseWeight": 0.007772372747778352,
+   "weight": 0.007727327992650933,
+   "baseWeight": 0.007727327992650933,
    "amount": 4004,
    "transactions": 4
   }
