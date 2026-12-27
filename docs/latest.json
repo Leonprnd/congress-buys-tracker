@@ -2,18 +2,18 @@
  "schema": 1,
  "source": "Eigen berekening",
  "disclaimer": "Eigen benadering op basis van officiële meldingen. GEEN officiële Quiver-ranglijst.",
- "generatedAt": "2026-12-26T13:35:57.386Z",
- "asOf": "2026-12-26",
+ "generatedAt": "2026-12-27T13:49:15.521Z",
+ "asOf": "2026-12-27",
  "latestPublished": "2026-12-22",
  "latestTrade": "2026-12-11",
- "sourceCheckedAt": "2026-12-26T13:35:57.292Z",
+ "sourceCheckedAt": "2026-12-27T13:49:15.451Z",
  "coverage": {
   "huis": true,
   "senaat": false
  },
  "warnings": [
   "Senaat ontbreekt: alleen Huis-meldingen zijn meegeteld. De echte lijst bevat ook Senaatsaankopen.",
-  "49 House-melding(en) konden niet gelezen worden (gescand of fout); hun aankopen ontbreken."
+  "48 House-melding(en) konden niet gelezen worden (gescand of fout); hun aankopen ontbreken."
  ],
  "parameters": {
   "windowDays": 90,
@@ -25,10 +25,10 @@
   "status": "indicatief gekalibreerd op 1 ongedateerde Quiver-momentopname (top 4 binnen 0,1 pt); niet bevestigd"
  },
  "stats": {
-  "tickers": 168,
-  "transactions": 261,
+  "tickers": 167,
+  "transactions": 255,
   "duplicatesRemoved": 18,
-  "totalAmount": 618261
+  "totalAmount": 486255
  },
  "stability": {
   "variants": 15,
@@ -38,16 +38,16 @@
   {
    "ticker": "PANW",
    "company": "Palo Alto Networks, Inc.",
-   "weight": 0.10675588465065725,
-   "baseWeight": 0.10675588465065725,
+   "weight": 0.13573742172316994,
+   "baseWeight": 0.13573742172316994,
    "amount": 66003,
    "transactions": 3
   },
   {
    "ticker": "MSFT",
    "company": "Microsoft Corporation",
-   "weight": 0.08896889824847434,
-   "baseWeight": 0.08896889824847434,
+   "weight": 0.11312171597207227,
+   "baseWeight": 0.11312171597207227,
    "amount": 55006,
    "transactions": 6
   }
@@ -56,122 +56,122 @@
   {
    "ticker": "PANW",
    "company": "Palo Alto Networks, Inc.",
-   "weight": 0.10675588465065725,
-   "baseWeight": 0.10675588465065725,
+   "weight": 0.13573742172316994,
+   "baseWeight": 0.13573742172316994,
    "amount": 66003,
    "transactions": 3
   },
   {
    "ticker": "MSFT",
    "company": "Microsoft Corporation",
-   "weight": 0.08896889824847434,
-   "baseWeight": 0.08896889824847434,
+   "weight": 0.11312171597207227,
+   "baseWeight": 0.11312171597207227,
    "amount": 55006,
    "transactions": 6
   },
   {
-   "ticker": "DDOG",
-   "company": "Datadog, Inc.",
-   "weight": 0.08249266895372666,
-   "baseWeight": 0.08249266895372666,
-   "amount": 51002,
-   "transactions": 2
-  },
-  {
-   "ticker": "EL",
-   "company": "Estee Lauder Companies, Inc.",
-   "weight": 0.08249266895372666,
-   "baseWeight": 0.08249266895372666,
-   "amount": 51002,
-   "transactions": 2
-  },
-  {
    "ticker": "MBGL",
    "company": "Mobility Global Inc.",
-   "weight": 0.08087361163003974,
-   "baseWeight": 0.08087361163003974,
+   "weight": 0.10282876268624487,
+   "baseWeight": 0.10282876268624487,
    "amount": 50001,
    "transactions": 1
   },
   {
    "ticker": "ARGX",
    "company": "argenx SE",
-   "weight": 0.02750133034430443,
-   "baseWeight": 0.02750133034430443,
+   "weight": 0.03496724969409055,
+   "baseWeight": 0.03496724969409055,
    "amount": 17003,
    "transactions": 3
   },
   {
    "ticker": "BHE",
    "company": "Benchmark Electronics, Inc.",
-   "weight": 0.025882273020617505,
-   "baseWeight": 0.025882273020617505,
-   "amount": 16002,
-   "transactions": 2
-  },
-  {
-   "ticker": "ON",
-   "company": "ON Semiconductor Corporation",
-   "weight": 0.025882273020617505,
-   "baseWeight": 0.025882273020617505,
+   "weight": 0.03290865903692507,
+   "baseWeight": 0.03290865903692507,
    "amount": 16002,
    "transactions": 2
   },
   {
    "ticker": "COO",
    "company": "The Cooper Companies, Inc.",
-   "weight": 0.025882273020617505,
-   "baseWeight": 0.025882273020617505,
+   "weight": 0.03290865903692507,
+   "baseWeight": 0.03290865903692507,
    "amount": 16002,
    "transactions": 2
   },
   {
    "ticker": "PEP",
    "company": "Pepsico, Inc.",
-   "weight": 0.025882273020617505,
-   "baseWeight": 0.025882273020617505,
+   "weight": 0.03290865903692507,
+   "baseWeight": 0.03290865903692507,
    "amount": 16002,
    "transactions": 2
   },
   {
-   "ticker": "GH",
-   "company": "Guardant Health, Inc.",
-   "weight": 0.024263215696930584,
-   "baseWeight": 0.024263215696930584,
-   "amount": 15001,
-   "transactions": 1
-  },
-  {
    "ticker": "SPGI",
    "company": "S&P Global Inc.",
-   "weight": 0.024263215696930584,
-   "baseWeight": 0.024263215696930584,
+   "weight": 0.03085006837975959,
+   "baseWeight": 0.03085006837975959,
    "amount": 15001,
    "transactions": 1
   },
   {
    "ticker": "NVDA",
    "company": "NVIDIA Corporation",
-   "weight": 0.012952458589495374,
-   "baseWeight": 0.012952458589495374,
+   "weight": 0.016468725257323832,
+   "baseWeight": 0.016468725257323832,
    "amount": 8008,
    "transactions": 8
   },
   {
    "ticker": "META",
    "company": "Meta Platforms, Inc.",
-   "weight": 0.00971434394212153,
-   "baseWeight": 0.00971434394212153,
+   "weight": 0.012351543942992874,
+   "baseWeight": 0.012351543942992874,
    "amount": 6006,
    "transactions": 6
   },
   {
    "ticker": "SPCX",
    "company": "Space Exploration Technologies Corp.",
-   "weight": 0.00971434394212153,
-   "baseWeight": 0.00971434394212153,
+   "weight": 0.012351543942992874,
+   "baseWeight": 0.012351543942992874,
    "amount": 6006,
    "transactions": 6
+  },
+  {
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices, Inc.",
+   "weight": 0.010292953285827395,
+   "baseWeight": 0.010292953285827395,
+   "amount": 5005,
+   "transactions": 5
+  },
+  {
+   "ticker": "ANT",
+   "company": "Anthropic, PBC",
+   "weight": 0.008234362628661916,
+   "baseWeight": 0.008234362628661916,
+   "amount": 4004,
+   "transactions": 4
+  },
+  {
+   "ticker": "T",
+   "company": "AT&T Inc.",
+   "weight": 0.006175771971496437,
+   "baseWeight": 0.006175771971496437,
+   "amount": 3003,
+   "transactions": 3
+  },
+  {
+   "ticker": "LRCX",
+   "company": "Lam Research Corporation",
+   "weight": 0.006175771971496437,
+   "baseWeight": 0.006175771971496437,
+   "amount": 3003,
+   "transactions": 3
   }
  ],
  "detailUrl": "https://leonprnd.github.io/congress-buys-tracker/"
