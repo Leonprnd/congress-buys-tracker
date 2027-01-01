@@ -2,11 +2,11 @@
  "schema": 1,
  "source": "Eigen berekening",
  "disclaimer": "Eigen benadering op basis van officiële meldingen. GEEN officiële Quiver-ranglijst.",
- "generatedAt": "2026-12-31T14:48:29.524Z",
- "asOf": "2026-12-31",
+ "generatedAt": "2027-01-01T15:14:22.236Z",
+ "asOf": "2027-01-01",
  "latestPublished": "2026-12-28",
  "latestTrade": "2026-12-21",
- "sourceCheckedAt": "2026-12-31T14:48:29.445Z",
+ "sourceCheckedAt": "2027-01-01T15:14:22.140Z",
  "coverage": {
   "huis": true,
   "senaat": false
