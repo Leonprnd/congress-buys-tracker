@@ -2,18 +2,18 @@
  "schema": 1,
  "source": "Eigen berekening",
  "disclaimer": "Eigen benadering op basis van officiële meldingen. GEEN officiële Quiver-ranglijst.",
- "generatedAt": "2027-01-01T15:14:22.236Z",
- "asOf": "2027-01-01",
- "latestPublished": "2026-12-28",
+ "generatedAt": "2027-01-02T13:58:18.019Z",
+ "asOf": "2027-01-02",
+ "latestPublished": "2026-12-31",
  "latestTrade": "2026-12-21",
- "sourceCheckedAt": "2027-01-01T15:14:22.140Z",
+ "sourceCheckedAt": "2027-01-02T13:58:17.950Z",
  "coverage": {
   "huis": true,
   "senaat": false
  },
  "warnings": [
   "Senaat ontbreekt: alleen Huis-meldingen zijn meegeteld. De echte lijst bevat ook Senaatsaankopen.",
-  "46 House-melding(en) konden niet gelezen worden (gescand of fout); hun aankopen ontbreken."
+  "47 House-melding(en) konden niet gelezen worden (gescand of fout); hun aankopen ontbreken."
  ],
  "parameters": {
   "windowDays": 90,
@@ -25,153 +25,153 @@
   "status": "indicatief gekalibreerd op 1 ongedateerde Quiver-momentopname (top 4 binnen 0,1 pt); niet bevestigd"
  },
  "stats": {
-  "tickers": 159,
-  "transactions": 237,
-  "duplicatesRemoved": 16,
-  "totalAmount": 454237
+  "tickers": 162,
+  "transactions": 275,
+  "duplicatesRemoved": 25,
+  "totalAmount": 2520275
  },
  "stability": {
   "variants": 15,
-  "sameTop2": 8
+  "sameTop2": 3
  },
  "top2": [
   {
-   "ticker": "PANW",
-   "company": "Palo Alto Networks, Inc.",
-   "weight": 0.14530520411151007,
-   "baseWeight": 0.14530520411151007,
-   "amount": 66003,
-   "transactions": 3
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation",
+   "weight": 0.1614942813780242,
+   "baseWeight": 0.1614942813780242,
+   "amount": 407010,
+   "transactions": 10
   },
   {
-   "ticker": "MSFT",
-   "company": "Microsoft Corporation",
-   "weight": 0.11889167989397605,
-   "baseWeight": 0.11889167989397605,
-   "amount": 54005,
-   "transactions": 5
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "weight": 0.14601858924125344,
+   "baseWeight": 0.14601858924125344,
+   "amount": 368007,
+   "transactions": 7
   }
  ],
  "positions": [
   {
-   "ticker": "PANW",
-   "company": "Palo Alto Networks, Inc.",
-   "weight": 0.14530520411151007,
-   "baseWeight": 0.14530520411151007,
-   "amount": 66003,
-   "transactions": 3
-  },
-  {
-   "ticker": "MSFT",
-   "company": "Microsoft Corporation",
-   "weight": 0.11889167989397605,
-   "baseWeight": 0.11889167989397605,
-   "amount": 54005,
-   "transactions": 5
-  },
-  {
-   "ticker": "MBGL",
-   "company": "Mobility Global Inc.",
-   "weight": 0.11007689818310705,
-   "baseWeight": 0.11007689818310705,
-   "amount": 50001,
-   "transactions": 1
-  },
-  {
-   "ticker": "ARGX",
-   "company": "argenx SE",
-   "weight": 0.037432001356120265,
-   "baseWeight": 0.037432001356120265,
-   "amount": 17003,
-   "transactions": 3
-  },
-  {
-   "ticker": "COO",
-   "company": "The Cooper Companies, Inc.",
-   "weight": 0.035228305928403016,
-   "baseWeight": 0.035228305928403016,
-   "amount": 16002,
-   "transactions": 2
-  },
-  {
-   "ticker": "PEP",
-   "company": "Pepsico, Inc.",
-   "weight": 0.035228305928403016,
-   "baseWeight": 0.035228305928403016,
-   "amount": 16002,
-   "transactions": 2
-  },
-  {
-   "ticker": "SPGI",
-   "company": "S&P Global Inc.",
-   "weight": 0.03302461050068577,
-   "baseWeight": 0.03302461050068577,
-   "amount": 15001,
-   "transactions": 1
-  },
-  {
    "ticker": "NVDA",
    "company": "NVIDIA Corporation",
-   "weight": 0.015425867994020742,
-   "baseWeight": 0.015425867994020742,
-   "amount": 7007,
+   "weight": 0.1614942813780242,
+   "baseWeight": 0.1614942813780242,
+   "amount": 407010,
+   "transactions": 10
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple Inc.",
+   "weight": 0.14601858924125344,
+   "baseWeight": 0.14601858924125344,
+   "amount": 368007,
    "transactions": 7
   },
   {
-   "ticker": "META",
-   "company": "Meta Platforms, Inc.",
-   "weight": 0.013222172566303493,
-   "baseWeight": 0.013222172566303493,
-   "amount": 6006,
-   "transactions": 6
-  },
-  {
-   "ticker": "SPCX",
-   "company": "Space Exploration Technologies Corp.",
-   "weight": 0.013222172566303493,
-   "baseWeight": 0.013222172566303493,
-   "amount": 6006,
-   "transactions": 6
-  },
-  {
-   "ticker": "AMD",
-   "company": "Advanced Micro Devices, Inc.",
-   "weight": 0.011018477138586245,
-   "baseWeight": 0.011018477138586245,
-   "amount": 5005,
-   "transactions": 5
+   "ticker": "GOOG",
+   "company": "Alphabet Inc.",
+   "weight": 0.1452238347005783,
+   "baseWeight": 0.1452238347005783,
+   "amount": 366004,
+   "transactions": 4
   },
   {
    "ticker": "ANT",
    "company": "Anthropic, PBC",
-   "weight": 0.008814781710868996,
-   "baseWeight": 0.008814781710868996,
-   "amount": 4004,
+   "weight": 0.13292636716231362,
+   "baseWeight": 0.13292636716231362,
+   "amount": 335011,
+   "transactions": 11
+  },
+  {
+   "ticker": "SPCX",
+   "company": "Space Exploration Technologies Corp.",
+   "weight": 0.10237414567854698,
+   "baseWeight": 0.10237414567854698,
+   "amount": 258011,
+   "transactions": 11
+  },
+  {
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices, Inc.",
+   "weight": 0.07340825901935305,
+   "baseWeight": 0.07340825901935305,
+   "amount": 185009,
+   "transactions": 9
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft Corporation",
+   "weight": 0.027777524278104572,
+   "baseWeight": 0.027777524278104572,
+   "amount": 70007,
+   "transactions": 7
+  },
+  {
+   "ticker": "PANW",
+   "company": "Palo Alto Networks, Inc.",
+   "weight": 0.026188808760948704,
+   "baseWeight": 0.026188808760948704,
+   "amount": 66003,
+   "transactions": 3
+  },
+  {
+   "ticker": "NFLX",
+   "company": "Netflix, Inc.",
+   "weight": 0.025791629881659738,
+   "baseWeight": 0.025791629881659738,
+   "amount": 65002,
+   "transactions": 2
+  },
+  {
+   "ticker": "MBGL",
+   "company": "Mobility Global Inc.",
+   "weight": 0.019839501641685926,
+   "baseWeight": 0.019839501641685926,
+   "amount": 50001,
+   "transactions": 1
+  },
+  {
+   "ticker": "MU",
+   "company": "Micron Technology, Inc.",
+   "weight": 0.012301435359236591,
+   "baseWeight": 0.012301435359236591,
+   "amount": 31003,
+   "transactions": 3
+  },
+  {
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc.",
+   "weight": 0.007143664877840712,
+   "baseWeight": 0.007143664877840712,
+   "amount": 18004,
    "transactions": 4
   },
   {
-   "ticker": "T",
-   "company": "AT&T Inc.",
-   "weight": 0.006611086283151746,
-   "baseWeight": 0.006611086283151746,
-   "amount": 3003,
+   "ticker": "ARGX",
+   "company": "argenx SE",
+   "weight": 0.006746485998551746,
+   "baseWeight": 0.006746485998551746,
+   "amount": 17003,
    "transactions": 3
   },
   {
-   "ticker": "LRCX",
-   "company": "Lam Research Corporation",
-   "weight": 0.006611086283151746,
-   "baseWeight": 0.006611086283151746,
-   "amount": 3003,
+   "ticker": "AMZN",
+   "company": "Amazon.com, Inc.",
+   "weight": 0.006746485998551746,
+   "baseWeight": 0.006746485998551746,
+   "amount": 17003,
    "transactions": 3
   },
   {
-   "ticker": "PG",
-   "company": "Procter & Gamble Company",
-   "weight": 0.006611086283151746,
-   "baseWeight": 0.006611086283151746,
-   "amount": 3003,
-   "transactions": 3
+   "ticker": "TSM",
+   "company": "Taiwan Semiconductor Manufacturing Company Ltd.",
+   "weight": 0.006349307119262779,
+   "baseWeight": 0.006349307119262779,
+   "amount": 16002,
+   "transactions": 2
   }
  ],
  "detailUrl": "https://leonprnd.github.io/congress-buys-tracker/"
